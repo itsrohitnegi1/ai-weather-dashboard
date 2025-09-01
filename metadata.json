@@ -1,0 +1,5 @@
+{
+  "name": "AI Weather Assistant",
+  "description": "A smart weather application that provides not just the forecast, but also actionable AI-powered insights on what to wear or carry, making your day easier to plan.",
+  "requestFramePermissions": []
+}
